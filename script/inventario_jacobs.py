@@ -1,5 +1,5 @@
 # Inventário dos arquivos ligados a https://www.jqjacobs.net/archaeology/geoglyph.html e às páginas
-# do mesmo site que ela liga (um nível). Uso: python3 -I script/inventario_jacobs.py tasks/inventario-jacobs.json
+# do mesmo site que ela liga (um nível). Uso: python3 -I script/inventario_jacobs.py tasks/done/inventario-jacobs.json
 
 import re, sys, time, json, urllib.request, urllib.parse, html
 OUT = sys.argv[1]

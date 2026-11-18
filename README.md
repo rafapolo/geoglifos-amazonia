@@ -18,7 +18,7 @@ Há anos, [James Q. Jacobs](https://www.jqjacobs.net/archaeology/geoglyph.html) 
 - Página: https://www.jqjacobs.net/archaeology/geoglyph.html
 - Arquivos dele: [`amazon_geoglyphs.kml`](https://www.jqjacobs.net/amazon/amazon_geoglyphs.kml), [`amazon_geoglyphs.xls`](https://www.jqjacobs.net/amazon/amazon_geoglyphs.xls), [`bolivia.kml`](https://www.jqjacobs.net/amazon/bolivia.kml), [`octagons.kml`](https://www.jqjacobs.net/kml/octagons.kml)
 - O desenho que inspirou o fundo verde e as pranchas: [`amazon_geoglyphs.jpg`](https://www.jqjacobs.net/kml/drawings/amazon_geoglyphs.jpg) (2021)
-- Inventário de tudo o que o site dele liga, com o que já está no mapa: [`tasks/inventario-jacobs.md`](tasks/inventario-jacobs.md)
+- Inventário de tudo o que o site dele liga, com o que já está no mapa: [`tasks/done/inventario-jacobs.md`](tasks/done/inventario-jacobs.md)
 
 ## Camadas
 

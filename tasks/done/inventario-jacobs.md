@@ -2,7 +2,7 @@
 
 Feito em 2026-11-04 por `script/inventario_jacobs.py`.
 - **O que foi lido:** a página https://www.jqjacobs.net/archaeology/geoglyph.html e as 6 páginas do mesmo site que ela liga, um nível abaixo: `/archaeo/`, `/kml/`, `/andes/` e `newark_arcs.html`.
-- **O que saiu:** 181 arquivos ligados. Estão todos em `tasks/inventario-jacobs.json`, com status HTTP, tamanho e data.
+- **O que saiu:** 181 arquivos ligados. Estão todos em `tasks/done/inventario-jacobs.json`, com status HTTP, tamanho e data.
 - **Para que serve:** deixar claro o que já usamos e o que ainda pode servir às tarefas, como o desenho em `tasks/desenho-geoglifos.md`.
 
 ## Dados (KML, KMZ, XLS): o que já está no mapa
