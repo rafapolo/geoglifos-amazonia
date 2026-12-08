@@ -1,5 +1,5 @@
 // Mapa: cria o MapLibre, carrega os dados e monta as camadas, os balões e a coluna de fotos.
-// Carregado com defer, depois de maplibre-gl.js e antes de som.js, tour.js e navegacao.js (no build, tudo vira app.js).
+// Carregado com defer, depois do módulo do MapLibre (window.maplibregl) e antes de som.js, tour.js e navegacao.js (no build, tudo vira app.js).
 const map = new maplibregl.Map({
   container: 'map',
   center: [-67.3, -9.7], zoom: 6.3, minZoom: 4.3, maxZoom: 16, attributionControl: false,

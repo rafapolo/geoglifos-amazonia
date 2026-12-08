@@ -23,10 +23,10 @@
 <meta name="twitter:description" content="O mapa das estruturas de terra pré-colombianas do sudoeste da Amazônia, com um tour de 2 minutos.">
 <meta name="twitter:image" content="https://xn--2dk.xyz/dataviz/geoglifos-amazonia/og.jpg">
 <meta name="twitter:image:alt" content="Geoglifo do Tequinho, no Acre, visto por satélite">
-<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@6.21.0/dist/maplibre-gl.css">
 <!-- conexão com o satélite aberta cedo; fontes e dados da abertura baixando em paralelo com o mapa -->
 <link rel="preconnect" href="https://server.arcgisonline.com" crossorigin>
-<link rel="preload" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" as="script">
+<link rel="modulepreload" href="https://unpkg.com/maplibre-gl@6.21.0/dist/maplibre-gl.mjs">
 <link rel="preload" href="fontes/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="data/nature2026.geojson" as="fetch" crossorigin>
@@ -453,7 +453,8 @@
 </div>
 
 <script src="i18n.js"></script>
-<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" defer></script>
+<!-- MapLibre 6 só sai como módulo: um módulo sem async roda na mesma fila dos scripts defer, antes de mapa.js -->
+<script type="module">import * as maplibregl from "https://unpkg.com/maplibre-gl@6.21.0/dist/maplibre-gl.mjs"; window.maplibregl = maplibregl;</script>
 <div id="toast" role="status" aria-live="polite"></div>
 <script src="mapa.js" defer></script>
 <script src="som.js" defer></script>

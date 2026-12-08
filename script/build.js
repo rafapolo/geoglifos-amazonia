@@ -36,7 +36,8 @@ if (readdirSync(join(DIST, "data")).includes("local")) throw new Error("docs/dat
 const ML = join(RAIZ, "node_modules/maplibre-gl/dist");
 const mlVersao = JSON.parse(readFileSync(join(RAIZ, "node_modules/maplibre-gl/package.json"), "utf-8")).version;
 mkdirSync(join(DIST, "vendor"), { recursive: true });
-for (const f of ["maplibre-gl.js", "maplibre-gl.css"]) copyFileSync(join(ML, f), join(DIST, "vendor", f));
+// o .mjs acha o worker ao lado dele (new URL("./maplibre-gl-worker.mjs", import.meta.url))
+for (const f of ["maplibre-gl.mjs", "maplibre-gl-worker.mjs", "maplibre-gl.css"]) copyFileSync(join(ML, f), join(DIST, "vendor", f));
 
 // ── 3. scripts juntos e minificados ──
 const SCRIPTS = ["mapa.js", "som.js", "tour.js", "navegacao.js"];
@@ -59,7 +60,7 @@ const troca = (de, para) => {
   html = html.split(de).join(para); // todas as ocorrências (a URL do MapLibre aparece no preload e no script)
 };
 troca(`https://unpkg.com/maplibre-gl@${mlVersao}/dist/maplibre-gl.css`, `vendor/maplibre-gl.css?v=${mlVersao}`);
-troca(`https://unpkg.com/maplibre-gl@${mlVersao}/dist/maplibre-gl.js`, `vendor/maplibre-gl.js?v=${mlVersao}`);
+troca(`https://unpkg.com/maplibre-gl@${mlVersao}/dist/maplibre-gl.mjs`, `./vendor/maplibre-gl.mjs?v=${mlVersao}`);
 // i18n.js (7 KB) roda antes de tudo: vai embutido na página, sem um pedido a mais bloqueando a primeira pintura
 troca(`<script src="i18n.js"></script>`, `<script>${i18n.code.replace(/<\/script/gi, "<\\/script")}</script>`);
 // tudo com defer (MapLibre, depois app.js = mapa + som + tour + navegação): o painel pinta antes de o mapa existir
